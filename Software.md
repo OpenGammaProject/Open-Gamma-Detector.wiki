@@ -6,4 +6,4 @@
 
 # PC (Analysis) Software
 
-## Python scripts
+## Python Scripts
