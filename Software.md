@@ -4,6 +4,8 @@
 
 ## Programming the MCU
 
-# PC (Analysis) Software
+# PC Software
+
+## Analysis
 
 ## Python Scripts
