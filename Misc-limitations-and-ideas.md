@@ -1,0 +1,5 @@
+# Cooling the SiPM
+
+# Shielding from background radiation
+
+# True stand-alone operation
